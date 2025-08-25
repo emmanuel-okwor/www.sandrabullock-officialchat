@@ -1,0 +1,87 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>{% block title %}sandrabullock-fancard{% endblock title %}</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <style>
+      body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      }
+      .card {
+        border-radius: 20px;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+      .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+      }
+      .btn i {
+        display: block;
+      }
+      .btn:hover {
+        transform: translateY(-2px);
+      }
+    </style>
+  </head>
+  <body>
+    <section
+      class="py-5"
+      style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); min-height: 100vh;"
+    >
+      <div class="container">
+        <div class="card shadow-sm p-4 mb-4" style="max-width: 600px; margin: auto;">
+          <h4 class="text-center mb-4 fw-bold">💳 Buy Your Fan Card</h4>
+          <p class="text-center mb-4">
+            Be part of my beautiful journey by getting your official Sandra
+            Bullock Fan Card. 💫 Every true member of my community has their
+            card — it’s my way of keeping our circle genuine and special.
+            Thank you for choosing to be with me again, it truly means the world. 🥰😘❤🤍🩶🫶🩵🤎
+          </p>
+
+          <div class="row g-3 justify-content-center text-center">
+  <!-- WhatsApp -->
+  <div class="col-6 col-md-4 col-lg-2">
+    <a href="https://wa.me/19382516774" target="_blank" class="btn btn-outline-success w-100 py-3 shadow-sm rounded-3">
+      <i class="fab fa-whatsapp fa-2x mb-2"></i> WhatsApp
+    </a>
+  </div>
+  <!-- Zangi -->
+  <div class="col-6 col-md-4 col-lg-2">
+    <a href="https://services.zangi.com/dl/conversation/4810487012" target="_blank" class="btn btn-outline-info w-100 py-3 shadow-sm rounded-3">
+      <i class="fas fa-comment-dots fa-2x mb-2"></i> Zangi
+    </a>
+  </div>
+  <!-- Email -->
+  <div class="col-6 col-md-4 col-lg-2">
+    <a href="mailto:sandysandraab@gmail.com" class="btn btn-outline-dark w-100 py-3 shadow-sm rounded-3">
+      <i class="fas fa-envelope fa-2x mb-2"></i> Email
+    </a>
+  </div>
+</div>
+
+
+        </div>
+
+        <div class="text-center">
+          <a
+            href="{% url 'dashboard' %}"
+            class="btn btn-primary text-white py-2 px-4 rounded-pill shadow-sm"
+          >
+            ← Back to Dashboard
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
